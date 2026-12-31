@@ -1,0 +1,32 @@
+[
+  {
+    "rule": "aws-access-token",
+    "file": ".github/workflows/ci.yml",
+    "sha256": "9425befbbcb96e7701c4d43b099fe9e92697990ae85f09d92c6e8aa65d575b4a"
+  },
+  {
+    "rule": "aws-access-token",
+    "file": ".github/workflows/ci.yml",
+    "sha256": "94d1f414bc573bc837d795a134eb62984db150393f005a72751832561a203464"
+  },
+  {
+    "rule": "aws-access-token",
+    "file": ".github/workflows/cron.yml",
+    "sha256": "9425befbbcb96e7701c4d43b099fe9e92697990ae85f09d92c6e8aa65d575b4a"
+  },
+  {
+    "rule": "aws-access-token",
+    "file": ".github/workflows/cron.yml",
+    "sha256": "94d1f414bc573bc837d795a134eb62984db150393f005a72751832561a203464"
+  },
+  {
+    "rule": "aws-access-token",
+    "file": "ci/workflows.yml",
+    "sha256": "9425befbbcb96e7701c4d43b099fe9e92697990ae85f09d92c6e8aa65d575b4a"
+  },
+  {
+    "rule": "aws-access-token",
+    "file": "ci/workflows.yml",
+    "sha256": "94d1f414bc573bc837d795a134eb62984db150393f005a72751832561a203464"
+  }
+]
